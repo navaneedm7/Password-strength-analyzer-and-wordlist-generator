@@ -1,1 +1,1 @@
-# Password-strength-analyzer-and-wordlist-generator
+This project is a Password Strength Analyzer combined with a Custom Wordlist Generator that evaluates how secure a password is and demonstrates how attackers can guess weak passwords. It uses entropy calculations and the zxcvbn library to measure password strength, while also generating targeted wordlists based on personal information and common patterns. The tool helps users understand password vulnerabilities and highlights the importance of creating strong, unpredictable passwords.
